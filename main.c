@@ -15,6 +15,6 @@ int main(void)
 int func2(int a, int b)
 {
     /* TODO: a から b を引いた値を返す */
-    result = a - b;
+    arg = a - b;
     return 0;
 }
